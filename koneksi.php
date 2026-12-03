@@ -1,5 +1,5 @@
 <?php
-$host = "localhost";
+$host = "mysql-<youraccount>.alwaysdata.net";
 $user = "siati";
 $pass = "TJRUyQz25Ax.#JH";
 $db = "db_tiupnyk";

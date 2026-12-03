@@ -2,7 +2,7 @@
 $host = "mysql-siati.alwaysdata.net";
 $user = "siati";
 $pass = "TJRUyQz25Ax.#JH";
-$db = "db_tiupnyk";
+$db = "siati_db_tiupnyk";
 
 // Pastikan variabel $user dipanggil di sini, bukan variabel lain yang kosong
 $koneksi = mysqli_connect($host, $user, $pass, $db);

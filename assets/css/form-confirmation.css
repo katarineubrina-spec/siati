@@ -1,0 +1,120 @@
+.form-confirmation-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 10000;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    background: rgba(0, 0, 51, 0.58);
+}
+
+.form-confirmation-backdrop.is-visible {
+    display: flex;
+}
+
+.form-confirmation-dialog {
+    width: min(100%, 460px);
+    padding: 30px;
+    border-top: 5px solid var(--cyan-accent, #00aeef);
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 18px 55px rgba(0, 0, 0, 0.28);
+    text-align: center;
+    animation: form-confirmation-enter 0.18s ease-out;
+}
+
+.form-confirmation-icon {
+    display: inline-flex;
+    width: 58px;
+    height: 58px;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 14px;
+    border-radius: 50%;
+    background: #fff6db;
+    color: #9a6700;
+    font-size: 25px;
+}
+
+.form-confirmation-title {
+    margin: 0 0 10px;
+    color: var(--text-navy, #000033);
+    font-size: 21px;
+}
+
+.form-confirmation-message {
+    margin: 0;
+    color: #4b5563;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.form-confirmation-actions {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 25px;
+}
+
+.form-confirmation-button {
+    min-width: 120px;
+    padding: 11px 18px;
+    border: 1px solid transparent;
+    border-radius: 6px;
+    cursor: pointer;
+    font: inherit;
+    font-weight: 600;
+    transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.form-confirmation-cancel {
+    border-color: #cbd5e1;
+    background: #fff;
+    color: #334155;
+}
+
+.form-confirmation-cancel:hover {
+    background: #f1f5f9;
+}
+
+.form-confirmation-submit {
+    background: var(--blue-grad-start, #00004d);
+    color: #fff;
+}
+
+.form-confirmation-submit:hover {
+    background: var(--blue-grad-end, #0a0a85);
+}
+
+@keyframes form-confirmation-enter {
+    from {
+        opacity: 0;
+        transform: translateY(8px) scale(0.98);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@media (max-width: 480px) {
+    .form-confirmation-dialog {
+        padding: 25px 20px;
+    }
+
+    .form-confirmation-actions {
+        flex-direction: column-reverse;
+    }
+
+    .form-confirmation-button {
+        width: 100%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .form-confirmation-dialog {
+        animation: none;
+    }
+}
